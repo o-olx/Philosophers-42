@@ -62,4 +62,5 @@ Le but est de gérer correctement plusieurs threads (philosophes) qui partagent 
 ## 🫐 Auteur
 
 * Océane (ocviller)
+* Piscine de Mars 2025
 * Projet réalisé à 42 Paris, 2025
